@@ -1,0 +1,373 @@
+{
+  "sidebar": [
+    {
+      "title": "Timonel",
+      "items": [
+        {
+          "to": "/",
+          "label": "Introducción"
+        },
+        {
+          "to": "/vocabulario",
+          "label": "Vocabulario marinero",
+
+          "toc": [
+            {
+              "id": "partes-principales",
+              "title": "Partes principales de una embarcación"
+            },
+            {
+              "id": "instrumentos",
+              "title": "Instrumentos de navegación"
+            },
+            {
+              "id": "posiciones",
+              "title": "Navegación con respecto al viento"
+            },
+            {
+              "id": "partes-velas",
+              "title": "Partes de las velas"
+            },
+            {
+              "id": "partes-casco",
+              "title": "Partes del casco"
+            },
+            {
+              "id": "dimensiones-embarcacion",
+              "title": "Dimensiones de una embarcación"
+            },
+            {
+              "id": "fondeo",
+              "title": "Fondeo"
+            },
+            {
+              "id": "modelos-anclas",
+              "title": "Modelos de anclas"
+            }
+          ]
+        },
+        {
+          "to": "/meteorologia",
+          "label": "Meteorología",
+
+          "toc": [
+            {
+              "id": "velas-proa",
+              "title": "Velas de proa"
+            },
+            {
+              "id": "partes-vela",
+              "title": "Partes de una vela"
+            },
+            {
+              "id": "rangos-viento",
+              "title": "Rangos de viento"
+            },
+            {
+              "id": "oleaje",
+              "title": "Oleaje"
+            },
+            {
+              "id": "atmosfera-troposfera",
+              "title": "Atmósfera y troposfera"
+            },
+            {
+              "id": "presion-atmosferica",
+              "title": "Presión atmosférica"
+            },
+            {
+              "id": "efecto-coriolis",
+              "title": "Efecto Coriolis"
+            },
+            {
+              "id": "centros-semipermanentes",
+              "title": "Centros semipermanentes en Sudamérica"
+            },
+            {
+              "id": "cinturones-planetarios",
+              "title": "Cinturones planetarios"
+            },
+            {
+              "id": "vientos-termicos",
+              "title": "Vientos térmicos"
+            },
+            {
+              "id": "escala-beaufort",
+              "title": "Escala Beaufort"
+            },
+            {
+              "id": "olas",
+              "title": "Olas"
+            },
+            {
+              "id": "punto-rocio",
+              "title": "Punto de rocío"
+            },
+            {
+              "id": "sudestada",
+              "title": "Sudestada"
+            },
+            {
+              "id": "pampero",
+              "title": "Pampero"
+            }
+          ]
+        },
+        {
+          "to": "/ripa",
+          "label": "R.I.P.A",
+
+          "toc": [
+            {
+              "id": "derechos-paso",
+              "title": "Derechos de paso"
+            },
+            {
+              "id": "luces-navegacion-posicion",
+              "title": "Luces de navegación"
+            },
+            {
+              "id": "prioridad",
+              "title": "Orden de prioridad"
+            },
+            {
+              "id": "luces-fondeo",
+              "title": "Luces de fondeo y varado"
+            },
+            {
+              "id": "remolcado",
+              "title": "Luces de remolcado"
+            },
+            {
+              "id": "canales-emergencia",
+              "title": "Canales de emergencia"
+            },
+            {
+              "id": "señales-acusticas",
+              "title": "Señales acústicas"
+            }
+          ]
+        },
+        {
+          "to": "/iala",
+          "label": "I.A.L.A",
+
+          "toc": [
+            {
+              "id": "boyas-laterales",
+              "title": "Boyas laterales"
+            },
+            {
+              "id": "canal-preferido",
+              "title": "Canal preferido"
+            },
+            {
+              "id": "boya-peligro-aislado",
+              "title": "Boyas de peligro aislado"
+            },
+            {
+              "id": "boya-aguas-seguras",
+              "title": "Boyas de aguas seguras"
+            },
+            {
+              "id": "boya-medio-canal",
+              "title": "Boyas de medio canal"
+            },
+            {
+              "id": "boya-senal-especial",
+              "title": "Boyas de señal especial"
+            },
+            {
+              "id": "boyas-cardinales",
+              "title": "Boyas cardinales"
+            }
+          ]
+        },
+        {
+          "to": "/reginave",
+          "label": "REGINAVE",
+
+          "toc": [
+            {
+              "id": "categorias-navegantes-deportivos",
+              "title": "Categorías para navegantes deportivos"
+            },
+            {
+              "id": "elementos-timonel",
+              "title": "Elementos para timonel"
+            },
+            {
+              "id": "elementos-patron",
+              "title": "Elementos para patrón"
+            },
+            {
+              "id": "identificacion-embarcaciones",
+              "title": "Identificación de embarcaciones"
+            },
+            {
+              "id": "salida-pais",
+              "title": "Salida del país"
+            },
+            {
+              "id": "navegaciones-cortas",
+              "title": "Navegaciones cortas"
+            },
+            {
+              "id": "otros-tramites",
+              "title": "Otros trámites"
+            }
+          ]
+        },
+        {
+          "to": "/cartas-nauticas",
+          "label": "Cartas náuticas",
+
+          "toc": [
+            {
+              "id": "atlas-cartografico",
+              "title": "Atlas cartográfico y escalas"
+            },
+            {
+              "id": "informacion-carta-nautica",
+              "title": "Información de la carta"
+            },
+            {
+              "id": "canales",
+              "title": "Canales y Canal Mitre"
+            },
+            {
+              "id": "h-5000",
+              "title": "Publicación H-5000"
+            },
+            {
+              "id": "senalizacion-luminosa",
+              "title": "Señalización luminosa"
+            },
+            {
+              "id": "regimenes-de-luz",
+              "title": "Regímenes de luz"
+            },
+            {
+              "id": "latitud-longitud",
+              "title": "Latitud y longitud"
+            },
+            {
+              "id": "distancia",
+              "title": "Distancia"
+            },
+            {
+              "id": "proyeccion-mercator",
+              "title": "Proyección Mercator"
+            },
+            {
+              "id": "magnetismo-terrestre",
+              "title": "Magnetismo terrestre"
+            },
+            {
+              "id": "posicionamiento",
+              "title": "Posicionamiento"
+            },
+            {
+              "id": "posicion-puntos-notables",
+              "title": "Posicionamiento por puntos notables"
+            },
+            {
+              "id": "posicion-distancia",
+              "title": "Posicionamiento con distancia"
+            },
+            {
+              "id": "posicion-isobata",
+              "title": "Posicionamiento con isobatas"
+            },
+            {
+              "id": "profundidades",
+              "title": "Profundidades"
+            },
+            {
+              "id": "colores",
+              "title": "Colores"
+            }
+          ]
+        },
+        {
+          "to": "/mareas",
+          "label": "Mareas",
+
+          "toc": [
+            {
+              "id": "tabla-mareas",
+              "title": "Tabla de mareas"
+            },
+            {
+              "id": "donde-se-dan-mareas",
+              "title": "Dónde se dan las mareas"
+            },
+            {
+              "id": "variables-mareas",
+              "title": "Variables de las mareas"
+            },
+            {
+              "id": "movimientos-luna-tierra",
+              "title": "Movimientos Tierra-Luna"
+            },
+            {
+              "id": "fases-lunares",
+              "title": "Fases de la Luna"
+            },
+            {
+              "id": "gravitacion",
+              "title": "Gravitación"
+            },
+            {
+              "id": "ingreso-puerto",
+              "title": "Ingreso a puerto"
+            }
+          ]
+        },
+        {
+          "to": "/precauciones",
+          "label": "Precauciones",
+
+          "toc": [
+            {
+              "id": "incendios",
+              "title": "Incendios"
+            },
+            {
+              "id": "triangulo-fuego",
+              "title": "Triángulo del fuego"
+            },
+            {
+              "id": "matafuegos",
+              "title": "Matafuegos"
+            },
+            {
+              "id": "rumbos",
+              "title": "Rumbos (vías de agua)"
+            },
+            {
+              "id": "espiches",
+              "title": "Espiches"
+            },
+            {
+              "id": "palet-colision",
+              "title": "Palet de colisión"
+            },
+            {
+              "id": "desarboladura",
+              "title": "Desarboladura"
+            },
+            {
+              "id": "rotura-timon",
+              "title": "Rotura de timón"
+            },
+            {
+              "id": "hombre-al-agua",
+              "title": "Hombre al agua"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
